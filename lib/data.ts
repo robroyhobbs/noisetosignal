@@ -2,6 +2,271 @@ import type { NoiseWeek, Dilemma, BenchmarkStage, NoiseSource } from "./types";
 
 export const weeks: NoiseWeek[] = [
   {
+    weekOf: "2026-12-21",
+    noiseCount: 378,
+    signalCount: 5,
+    ratio: 75.6,
+    note: "Ramp's $78 billion round and Deel's party-emoji launch filled the feed. Founders needed the Seed median next to the $100 million top decile, the severance on Vanta's cut after $400 million of ARR, and the Character.AI conversations a buyer cannot take.",
+    signal: [
+      {
+        id: "s22-1",
+        title:
+          "Down Rounds Fell to Lowest Rate Since 2022, but Gains Not Shared Evenly – Venture Beacon Q3 2026",
+        url: "https://www.fenwick.com/insights/publications/down-rounds-fell-lowest-rate-2022-gains-not-shared-evenly-venture-beacon-q3",
+        source: "Fenwick",
+        whyItMatters:
+          "Fenwick's Q3 2026 Venture Beacon, built on Carta data, says down rounds were 11.5% of Seed and Series A priced rounds, down from 16.5% a year earlier, and 11.7% of Series B+ rounds, down from 19.6%. Median pre-money valuations reached $20 million at Seed and $64 million at Series A. On a post-money basis the Seed median was $25 million and the 90th percentile was $100 million. At Series A the post-money median was $80 million and the 90th percentile was $300 million. Median time from Seed to Series A was 707 days, about 23 months, still above the 582 days of 2020. Greater-than-1x liquidation preferences appeared in 4.3% of priced rounds, cumulative dividends in 4.8%, and participating preferred in 8.6%. AI companies took 54.6% of venture dollars. Price a live round off the median for your stage. Keep runway for the Seed-to-A gap. A $100 million Seed post-money is the 90th percentile.",
+        category: "fundraising",
+        position: 1,
+      },
+      {
+        id: "s22-2",
+        title: "Changes to Vanta's team",
+        url: "https://www.vanta.com/resources/changes-to-vantas-team",
+        source: "Vanta",
+        whyItMatters:
+          "Christina Cacioppo wrote that Vanta is reducing the team by about 16% after crossing $400mm in ARR, seven months after crossing $300mm. She said headcount doubled and the company ended up with overlapping teams and roles across GTM, G&A and EPD, and that more people stopped meaning more revenue. Departing employees get transition pay starting at 12 weeks of base pay plus one additional week for every year at Vanta, six months of healthcare costs, and a waived one-year vesting cliff for people who have been there less than a year. She wrote that she has \"chosen to cut past the point of comfort\" and that Vanta is not lowering its revenue goals. If headcount doubled and revenue per person fell, put the severance and the revenue goal in the note with the cut.",
+        category: "hiring",
+        position: 2,
+      },
+      {
+        id: "s22-3",
+        title:
+          "Judge Approves Character.AI Sale After Bonta, AGs Resolve Privacy Concerns",
+        url: "https://www.kqed.org/news/12114814/judge-approves-character-ai-sale-after-bonta-ags-resolve-privacy-concerns",
+        source: "KQED",
+        whyItMatters:
+          "A Delaware bankruptcy judge approved the sale of Character.AI's platform. California Attorney General Rob Bonta and 48 other attorneys general then reached an agreement with buyer Smirks and Pangs Acquisition LLC. The deal prohibits transferring data from users known to be under 18, requires each user to opt in before private conversations transfer, and bars transfer of conversations with chatbots that presented themselves as therapists, doctors, lawyers, or other licensed professionals. Character.AI said accounts and data of under-18 users will not transfer and the under-18 experience will wind down. Disney's separate transaction is a $20 million license of certain intellectual property. If the product stores private user conversations, write down which records a buyer can take and which ones stay behind.",
+        category: "product",
+        position: 3,
+      },
+      {
+        id: "s22-4",
+        title:
+          "‘You’re fired as a service’: $17.3 billion HR company apologizes for party emoji as it rolls out layoffs as a service",
+        url: "https://fortune.com/2026/12/17/deel-termination-service-layoffs-as-a-service-backlash-party-emoji/",
+        source: "Fortune",
+        whyItMatters:
+          "Deel CEO Alex Bouaziz launched Deel Termination Service on X with \"Big day at Deel\" and a party emoji, then said the emoji was a mistake. The product is for employer-of-record customers. The employer still pays notice, statutory severance, and other government-mandated costs. Deel covers negotiated settlements, litigation costs, and legal fees up to $75,000 per employee, for an annual fee of 5% of each enrolled worker's gross salary. For workers already on the payroll, coverage starts three months after enrollment. Mass terminations are handled case by case. If you hire abroad through an employer of record, price a firing before you need one, and have someone other than the CEO read the launch post.",
+        category: "leadership",
+        position: 4,
+      },
+      {
+        id: "s22-5",
+        title: "AI dating app Sitch is shutting down after raising millions",
+        url: "https://www.businessinsider.com/ai-matchmaking-dating-app-sitch-shutting-down-a16z-2026-12",
+        source: "Business Insider",
+        whyItMatters:
+          "Sitch told users it would shut down at the end of the year: \"After 2 years of helping people meet, we've made the hard decision to close Sitch.\" Business Insider previously reported that the startup raised $9 million. The site listed more than 35,000 members across New York, San Francisco, Los Angeles, Chicago, and Austin. Until it recently switched to a free model, the app cost users $90 for three matches. It now directs users to another matchmaking app, Juno. Cofounder Nandini Mullaji left in February, and the company trimmed staff earlier this year. Name the closing date and where members go before the last week.",
+        category: "product",
+        position: 5,
+      },
+    ],
+    noise: [
+      {
+        id: "n22-1",
+        title: "Ramp hit $78 billion. Reprice your Series A this week.",
+        url: "#",
+        source: "LinkedIn",
+        offense:
+          "Ramp expects to end 2026 above $2.5 billion in annualized revenue, on its third raise this year. The post used that valuation as a target for a company that has not closed a Series A.",
+      },
+      {
+        id: "n22-2",
+        title: "Down rounds fell to 11.5%. Seed is easy again.",
+        url: "#",
+        source: "Twitter/X",
+        offense:
+          "Fenwick put the Seed post-money median at $25 million and the 90th percentile at $100 million. The post quoted the down-round rate and left out the spread.",
+      },
+      {
+        id: "n22-3",
+        title: "Deel launched firing as a service. Five leadership lessons.",
+        url: "#",
+        source: "Substack",
+        offense:
+          "The launch post opened with a party emoji. The thread turned the apology into a carousel.",
+      },
+    ],
+  },
+
+  {
+    weekOf: "2026-12-14",
+    noiseCount: 378,
+    signalCount: 5,
+    ratio: 75.6,
+    note: "Exa's jump to $7 billion and Mecka's round two months after its last one filled the feed. Founders needed the new preferred veto on an acquihire, the severance on a cut taken while the business is growing, and a deck label for whether ARR is revenue under contract.",
+    signal: [
+      {
+        id: "s21-1",
+        title:
+          "Resetting 'Market': Key Investor and Company Takeaways from the NVCA's Year-End 2026 Model Document Updates",
+        url: "https://www.thompsoncoburn.com/insights/resetting-market-key-investor-and-company-takeaways-from-the-nvcas-year-end-2026-model-document-updates/",
+        source: "Thompson Coburn",
+        whyItMatters:
+          "The NVCA's December 2026 models are the draft most priced rounds start from. An acquihire, a license or transfer of company IP or assets to a buyer that hires the senior executives at the same time, now requires preferred stockholder approval and cannot be approved by the board alone. The charter also adds consent, unless the Requisite Directors approve, for changing an executive's reporting relationship. The model term sheet, updated in December 2026, is largely consistent with these documents. Before you sign, mark which vetoes you will give, and check the new AI and privacy representations against your disclosure schedule.",
+        category: "fundraising",
+        position: 1,
+      },
+      {
+        id: "s21-2",
+        title: "An Update on December 2026 Organizational Changes",
+        url: "https://newsroom.spotify.com/2026-12-09/an-update-on-december-2026-organizational-changes/",
+        source: "Spotify",
+        whyItMatters:
+          "Co-CEOs Alex Norström and Gustav Söderström told employees the company is cutting approximately 5% of the workforce, around 400 people. They wrote that the business is strong, and that the strength is why they are acting now. Proposed changes in some countries, subject to workers council consultation, may affect around 250 roles in 2027. Those leaving keep regular pay through year-end, then severance averaging seven months. Teams will concentrate in Stockholm, London, São Paulo, New York, Singapore, and Los Angeles. Spotify is proposing to close the Netherlands office and reduce its engineering footprint in Germany, and it is updating Work From Anywhere. Ad-supported revenue rose 9% in the third quarter, three times the rate of each of the first two quarters of 2026. If you cut while revenue is still growing, put the percentage and the severance in the note, and say which offices close and which cuts are still a proposal.",
+        category: "hiring",
+        position: 2,
+      },
+      {
+        id: "s21-3",
+        title:
+          "A crypto wunderkind raised $35M from a16z, Thrive to solve AI's fundamental cybersecurity problem",
+        url: "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+        source: "TechCrunch",
+        whyItMatters:
+          "Formal raised a $35 million Series A led by Andreessen Horowitz, with Thrive Capital, Y Combinator, and Definition Capital. Founder Mokhtar Bacha says total funding is about $40 million. Customers install a client and a programmable proxy between agents and the systems they can reach. The proxy sets which systems an agent can open, what it can do, and where it can send data, even when the app behind it allows more. Bacha: \"a process, a system, an identity should only have access to what it needs to perform its job.\" He says agents inherit broad permissions and \"can perform thousands of actions at a speed.\" The company says customers include Cursor, Notion, Decagon, Lovable, Granola, Asana, and Mercury. Formal has 23 employees and will use the round to hire and open an office in New York. If you let an agent into a customer's systems, write that policy before the integration ships.",
+        category: "product",
+        position: 3,
+      },
+      {
+        id: "s21-4",
+        title:
+          "Blaize Launches Blaize Shift, a Company-Wide Program to Strengthen Operations and Build the Foundation for Sustainable Growth in Edge AI",
+        url: "https://www.blaize.com/press/blaize-launches-blaize-shift-a-company-wide-program-to-strengthen-operations-and-build-the-foundation-for-sustainable-growth-in-edge-ai/",
+        source: "Blaize",
+        whyItMatters:
+          "The board approved Blaize Shift under interim CEO and CFO Martin Costas. The company says fourth-quarter orders from customers outside China total more than $4 million, and that recent cuts have already produced about $18 million in annualized personnel-cost savings, a reduction of more than 50% from the personnel-cost run rate before the third quarter of 2026. Headcount \"has been reduced by more than approximately 60%.\" Specifications for the next chip are final. Production timing depends on financing the company says it is still evaluating, on acceptable terms. If you step in as interim CEO, publish the orders and the cut in the same note as the financing you do not have yet.",
+        category: "leadership",
+        position: 4,
+      },
+      {
+        id: "s21-5",
+        title:
+          "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+        url: "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+        source: "TechCrunch",
+        whyItMatters:
+          "Rogo raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst, after a $160 million Series C announced in April that reportedly valued it at $2 billion. The company says ARR has passed $100 million, up nearly 6x since January, across more than 500 firms. Keith Rabois posted: \"29/30 of the world's top banks are customers. And this is real ARR:).\" TechCrunch says he means revenue under contract. A run rate annualizes a month, a quarter, or sometimes a single day, and calls the result ARR. This is the denominator. In the deck, say which figure you are using.",
+        category: "market",
+        position: 5,
+      },
+    ],
+    noise: [
+      {
+        id: "n21-1",
+        title: "Exa hit $7B. Your seed round should clear a billion by spring.",
+        url: "#",
+        source: "LinkedIn",
+        offense:
+          "Exa raised $500 million at $7 billion after Menlo said it had passed $100 million of ARR. The post's lesson was to copy the price.",
+      },
+      {
+        id: "n21-2",
+        title: "Mecka is on track for $300M ARR. Book it.",
+        url: "#",
+        source: "Twitter/X",
+        offense:
+          "Mecka said it had passed $100 million in annualized run-rate revenue and was \"on track to hit $300M by year-end\" in terms of ARR. The post treated the year-end line as cash already in.",
+      },
+      {
+        id: "n21-3",
+        title: "Spotify cut 400 people. Here are 8 lessons from my Wrapped.",
+        url: "#",
+        source: "Substack",
+        offense:
+          "The co-CEOs published the percentage, seven months of average severance, and the offices they propose to close. The post had a listening persona.",
+      },
+    ],
+  },
+
+  {
+    weekOf: "2026-12-07",
+    noiseCount: 378,
+    signalCount: 5,
+    ratio: 75.6,
+    note: "Cognition's $78 billion round, Jeff Dean's $1.2 billion seed, and Jensen Huang's Senate hearing filled the feed. Founders needed to know how a two-price round works, what customers are owed when a product shuts down, and how to state what their product can't do.",
+    signal: [
+      {
+        id: "s20-1",
+        title: "Tiger Global in talks to back India's BharatPe at a steep valuation cut",
+        url: "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
+        source: "TechCrunch",
+        whyItMatters:
+          "BharatPe is discussing a round of around $100 million that would value it at over $900 million for existing investors, including Tiger Global, and around $1.5 billion for new ones. Its 2021 peak was $2.85 billion. The company spent three years rebuilding after a co-founder dispute: it cleaned up its merchant base, and operating revenue grew 11% to about $200 million with adjusted EBITDA of about $15.7 million. A two-price round lets new money in at a headline number while insiders take the markdown. If your next round comes in below the last one, ask how each price affects your option pool, anti-dilution terms, and employee morale before you sign.",
+        category: "fundraising",
+        position: 1,
+      },
+      {
+        id: "s20-2",
+        title: "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        url: "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+        source: "TechCrunch",
+        whyItMatters:
+          "Anything raised $11 million at a $100 million valuation, spent $2 million on the Anything.com domain, and had its app pulled from the App Store twice by Apple. It now disables its editor December 11, stops hosting January 4, and deletes customer code and databases after March 4, pointing users to Replit. Its agent product, Skydive, is winding down on the same January date. If customers run production apps on you, write the shutdown terms now: notice period, export format, and who you will send them to.",
+        category: "product",
+        position: 2,
+      },
+      {
+        id: "s20-3",
+        title: "Vibe-coding startups look to advertising for growth, but spam risks loom",
+        url: "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+        source: "TechCrunch",
+        whyItMatters:
+          "Emergent launched an agent that creates and runs Google Ads campaigns, weeks after Replit added the same feature. Emergent plans to charge for campaigns and for the AI tokens its agents use, but is still burning cash. Its February figure of a $100 million run rate drew scrutiny because it annualized recent usage-based spending; CEO Mukund Jha says it reflects cash collected. Ad fraud researcher Augustine Fou: \"When you automate the buying with no new or improved signals, you're simply automating the waste of money.\" Before adding a second revenue line, check that it improves retention, and label usage revenue as usage when you report ARR.",
+        category: "product",
+        position: 3,
+      },
+      {
+        id: "s20-4",
+        title: "Pangram CEO says we should 'not pretend' its AI detector is 'infallible'",
+        url: "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+        source: "TechCrunch",
+        whyItMatters:
+          "After Eric S. Raymond called Pangram \"a scam\" on X, CEO Max Spero replied in public: the company is confident that fully human text scores 100% human, but fully AI text may not score 100% AI, and mixed text has \"a lot of room to improve.\" He asked people to send cases they think Pangram got wrong. Pangram had just announced a $50 million round led by Andreessen Horowitz, and Substack integrated it this summer. When customers use your product for high-stakes calls, publish where it fails before a critic does it for you.",
+        category: "leadership",
+        position: 4,
+      },
+      {
+        id: "s20-5",
+        title: "Cognition reaches $78B valuation just 3 months after hitting $48B",
+        url: "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+        source: "TechCrunch",
+        whyItMatters:
+          "Cognition, maker of the coding agent Devin, raised over $3 billion at $78 billion, three months after raising $2 billion at $48 billion. In May it raised $1 billion at $26 billion. It says annualized run rate grew from nearly $900 million in September to more than $1.4 billion. This is the denominator. Investors are pricing revenue growth measured in months, and most companies will be compared against outliers like this one. Show your own growth by quarter and keep the comparison to companies at your stage.",
+        category: "market",
+        position: 5,
+      },
+    ],
+    noise: [
+      {
+        id: "n20-1",
+        title: "Cognition went from $26B to $78B since May. Here's how to 3x your valuation.",
+        url: "#",
+        source: "LinkedIn",
+        offense:
+          "Step one was reaching $1.4 billion in run rate. The post skipped step one.",
+      },
+      {
+        id: "n20-2",
+        title: "A $1.2B seed round means seed is dead",
+        url: "#",
+        source: "Twitter/X",
+        offense:
+          "One round, for Jeff Dean's new startup, was used to declare a stage of financing over.",
+      },
+      {
+        id: "n20-3",
+        title: "What Jensen Huang's Senate hearing teaches founders about composure",
+        url: "#",
+        source: "Substack",
+        offense:
+          "The headline was \"Jensen Huang does not recall.\" The lesson drawn was poise.",
+      },
+    ],
+  },
+
+  {
     weekOf: "2026-11-30",
     noiseCount: 378,
     signalCount: 5,
